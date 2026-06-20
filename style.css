@@ -1,0 +1,260 @@
+:root {
+    --bg-color: #fbf6ee;
+    --text-color: #5c4636;
+    --tasks-bg: #fffbf7;
+    --priority-bg: #ffebee;
+    --remember-bg: #f3e5f5;
+    --study-bg: #fffdf0;
+    --notes-bg: #f1f8e9;
+    --border-color: #e0d5c1;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Quicksand', sans-serif;
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        background-image:url('https://i.pinimg.com/1200x/d3/26/17/d32617fa5bad630252b707fa4c6c81d7.jpg');
+
+
+}
+
+.planner-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 2px dashed #eadaae;
+    position: relative;
+    background-image:url('https://i.pinimg.com/1200x/55/46/71/554671e046c08258c4e7f6851d2fb5e6.jpg');
+
+
+}
+
+.planner-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.sticky-note {
+    background-color: #d1c4e9;
+    padding: 10px 15px;
+    font-family: 'Fredoka', sans-serif;
+    transform: rotate(-5deg);
+    position: absolute;
+    left: 10px;
+    top: -10px;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.1);
+    font-size: 14px;
+    border-radius: 4px;
+
+}
+
+.main-title {
+    text-align: center;
+}
+
+.main-title h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 45px;
+    margin: 0;
+    letter-spacing: 2px;
+
+}
+
+.subtitle {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+    border-bottom: 2px solid #d1c4e9;
+    display: inline-block;
+    padding-bottom: 5px;
+
+
+}
+
+/* Grid Layout */
+.planner-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cards Base Styling */
+.card {
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.card h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    margin-top: 0;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Specific Card Colors */
+.tasks-card { background-color: var(--tasks-bg); border: 1px solid var(--border-color); grid-row: span 2; 
+}
+.priorities-card { background-color: var(--priority-bg); }
+.remember-card { background-color: var(--remember-bg);
+ }
+.study-card { background-color: var(--study-bg); border: 1px solid #fef5cc; }
+.notes-card { background-color: var(--notes-bg); 
+  background-image:url('https://i.pinimg.com/1200x/80/ec/99/80ec9988c7416b0396c75e9fa4b88bb4.jpg');
+
+}
+/* Inputs and Textareas customization */
+input[type="text"], textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-family: 'Quicksand', sans-serif;
+    color: var(--text-color);
+    font-size: 15px;
+    outline: none;
+    resize: none;
+}
+
+.input-group {
+    display: flex;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ebdcb9;
+    padding-bottom: 5px;
+}
+
+#task-input {
+    flex: 1;
+}
+
+#add-task-btn {
+    background: #c8e6c9;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--text-color);
+                    background-image:url('https://i.pinimg.com/736x/bd/4a/df/bd4adfdf10b6ba4a917d2fed06eb3bdf.jpg');
+
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 16px;
+    border-bottom: 1px dashed #ebdcb9;
+    padding-bottom: 5px;
+        background-image:url('https://i.pinimg.com/736x/d6/e1/e1/d6e1e1da1894e3c19114f82a42e82a97.jpg');
+
+}
+
+.todo-list li input[type="checkbox"] {
+    margin-right: 12px;
+    accent-color: #b39ddb;
+    transform: scale(1.2);
+    cursor: pointer;
+
+
+}
+
+.todo-list li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.priority-list, .study-list {
+    padding-left: 5px;
+    list-style: none;
+}
+
+.priority-list li, .study-list li {
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding-bottom: 5px;
+    background-image:url('https://i.pinimg.com/736x/d6/e1/e1/d6e1e1da1894e3c19114f82a42e82a97.jpg');
+
+}
+
+.grid-notes {
+    width: 100%;
+    height: 120px;
+    background-image: linear-gradient(#e0f2f1 1px, transparent 1px);
+    background-size: 100% 24px;
+    line-height: 24px;
+}
+
+/* Footer Self Care Section */
+.footer-section {
+    margin-top: 30px;
+    background-color: #f3e5f5;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.care-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.care-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.care-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.motivational-quote {
+    font-size: 14px;
+    color: #8d6e63;
+    border-top: 1px dashed #d1c4e9;
+    padding-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .planner-grid {
+        grid-template-columns: 1fr;
+    }
+    .tasks-card {
+        grid-row: auto;
+        
+
+    }
+}

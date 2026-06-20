@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="planner-container">
+        <div class="planner-header">
+            <div class="sticky-note">
+                <span>you got this! ♡</span>
+            </div>
+            <div class="main-title">
+                <h1>to do list</h1>
+                <p class="subtitle">plan it. do it. achieve it.</p>
+            </div>
+        </div>
+
+        <div class="planner-grid">
+            
+            <div class="card tasks-card">
+                <h2>TASKS <span class="icon">🌸</span></h2>
+                <div class="input-group">
+                    <input type="text" id="task-input" placeholder="Add a new task...">
+                    <button id="add-task-btn">+</button>
+                </div>
+                <ul id="task-list" class="todo-list">
+                    </ul>
+            </div>
+
+            <div class="right-column">
+                <div class="card priorities-card">
+                    <h2>PRIORITIES <span class="icon">💖</span></h2>
+                    <ol class="priority-list">
+                        <li><input type="text" placeholder="1. Most important thing..."></li>
+                        <li><input type="text" placeholder="2. Second priority..."></li>
+                        <li><input type="text" placeholder="3. Third priority..."></li>
+                    </ol>
+                </div>
+
+                <div class="card remember-card">
+                    <h2>REMEMBER <span class="icon">✨</span></h2>
+                    <textarea placeholder="Don't forget to note down quick reminders here..."></textarea>
+                </div>
+            </div>
+
+            <div class="card study-card">
+                <h2>STUDY GOALS <span class="icon">📖</span></h2>
+                <ul class="study-list">
+                    <li><input type="text" placeholder="• Goal 1"></li>
+                    <li><input type="text" placeholder="• Goal 2"></li>
+                    <li><input type="text" placeholder="• Goal 3"></li>
+                    <li><input type="text" placeholder="• Goal 4"></li>
+                </ul>
+            </div>
+
+            <div class="card notes-card">
+                <h2>NOTES <span class="icon">🌼</span></h2>
+                <textarea class="grid-notes" placeholder="Write your thoughts here..."></textarea>
+            </div>
+
+        </div>
+
+        <div class="footer-section">
+            <div class="care-title">DON'T FORGET TO... ♡</div>
+            <div class="care-icons">
+                <div class="care-item">💧 <span>drink water</span></div>
+                <div class="care-item">👁️‍🗨️ <span>get enough sleep</span></div>
+                <div class="care-item">🚶 <span>take breaks</span></div>
+                <div class="care-item">💟 <span>be kind to yourself</span></div>
+            </div>
+            <div class="motivational-quote">
+                small steps every day 🌸 big results ♡
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
